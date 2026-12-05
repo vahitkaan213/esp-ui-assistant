@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pio/
+.ollama-models/
+secrets.h
+bridge_config.h
+.env
+.private/

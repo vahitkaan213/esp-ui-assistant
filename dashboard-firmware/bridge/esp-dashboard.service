@@ -1,0 +1,14 @@
+[Unit]
+Description=ESP Desk Dashboard and KDE Connect bridge
+After=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/esp-ui-assistant/dashboard-firmware/bridge
+ExecStart=/usr/bin/python3 %h/esp-ui-assistant/dashboard-firmware/bridge/server.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
