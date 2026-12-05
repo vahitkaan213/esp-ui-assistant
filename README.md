@@ -7,6 +7,27 @@ It started as a pixel-clock dashboard and grew into a talking AI assistant with 
 
 *Real frames read from the board's framebuffer over USB serial: clock, system monitor, Claude Code usage, GitHub activity, macro deck and sound settings. The UI is a hard-coded "Arch terminal" theme with a tmux-style tab bar.*
 
+## Dashboard pages
+
+A tmux-style tab bar sits on top of every page; the BOOT button or the web panel switches pages. Everything works over USB or Wi-Fi.
+
+| Page | What it shows / does |
+|---|---|
+| **Clock** | Big pixel clock synced over NTP (Warsaw DST rules), date, week number, weather, a year-progress bar and a night mode. |
+| **Dashboard** | Clock and weather next to the to-do list, a Pomodoro timer and phone notifications from KDE Connect. |
+| **Tasks** | Eisenhower board (urgent / important columns); tasks are added from the web panel, tapped to complete. |
+| **Calendar** | Countdown to the next event, month view and agenda from any iCal feed (e.g. the university timetable), with 5-minute reminder cards. |
+| **Now Playing** | Album art, title, artist and progress from the PC's media player (MPRIS), with play/pause/next controls. |
+| **Lyric Art** | Kinetic, time-synced lyrics for the current song (LRCLIB), including Japanese titles. |
+| **Claude** | Claude Code usage: tokens today, last 5 h, messages, model, an hourly output chart, an animated mascot and ESC / Shift-Tab / Enter keys. |
+| **Git** | CI status of my repositories, pull requests waiting for review and a contribution heatmap from the GitHub API. |
+| **Deck** | 12-key USB HID macro pad: media, volume, mic mute, screenshot, desktop, window overview, terminal and hold-to-lock. |
+| **System** | CPU and GPU load, temperature, power and clocks, RAM, fan speed and network up/down rates. |
+| **Cook** | Kitchen countdown with −1 m / +30 s / +1 m / +5 m / +10 m buttons; keeps running on other pages and rings with a notification card when it ends. |
+| **Slideshow / Wallpaper** | Photos from the SD card; new wallpapers are uploaded from the web panel and duplicates are skipped. |
+| **Sound / Brightness / Battery** | UI sounds and notification tones with night mute; screen brightness; Li-ion voltage, charge level and a 30-minute graph. |
+| **Keyboard** | On-screen keyboard that types on the PC as a USB keyboard. |
+
 ## What's inside
 
 | Folder | What it is |
