@@ -3,6 +3,10 @@
 A desk companion built on a 4.3" ESP32-S3 touchscreen (GUITION JC4827W543, 480×272, NV3041A QSPI).
 It started as a pixel-clock dashboard and grew into a talking AI assistant with an animated character face.
 
+![Dashboard pages captured from the device](docs/screenshots/overview.png)
+
+*Real frames read from the board's framebuffer over USB serial: clock, system monitor, Claude Code usage, GitHub activity, macro deck and sound settings. The UI is a hard-coded "Arch terminal" theme with a tmux-style tab bar.*
+
 ## What's inside
 
 | Folder | What it is |
